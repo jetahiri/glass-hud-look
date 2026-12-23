@@ -43,4 +43,3 @@ Stop after each step and show the person. They judge by eye; that is the real te
 
 - One page per screenshot, the text column only, at normal zoom or one step larger. Small type is where reading slips. A code page may need two screenshots.
 - Send pack.md in order, then recipes.md, then the two pictures.
-- PROMPT.md holds the message to paste with them.
