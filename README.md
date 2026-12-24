@@ -43,3 +43,7 @@ Stop after each step and show the person. They judge by eye; that is the real te
 
 - One page per screenshot, the text column only, at normal zoom or one step larger. Small type is where reading slips. A code page may need two screenshots.
 - Send pack.md in order, then recipes.md, then the two pictures.
+
+## Also in this repo
+
+- [Semantic layer and metadata context layer](semantic-layer/README.md): a plain-language study guide, 15 diagrams, both as PDFs, and a prompt for an AI agent.
